@@ -1,0 +1,37 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* variaveis */
+
+:root {
+  --font-family-asap: "Asap", sans-serif;
+  --font-family-Inconsolata: "Inconsolata", monospace;
+  --font-family-Maven-Pro: "Maven Pro", sans-serif;
+
+  --title-lg: bold 56px/120% var(--font-family-asap);
+  --title-md: bold 24px/120% var(--font-family-asap);
+  --title-sm: bold 16px/120% var(--font-family-asap);
+
+  --subtitle: 500 20px/120% var(--font-family-Inconsolata);
+
+  --text-md: 500 16px/120% var(--font-family-Maven-Pro);
+  --text-sm: 400 14px/120% var(--font-family-Maven-Pro);
+
+  --color-principal-red: #e3646e;
+  --color-principal-purple: #bb72e9;
+  --color-principal-blue: #3996db;
+  --color-principal-green: #82bc4f;
+  --color-principal-yellow: #eabd5f;
+
+  --color-base-gray-100: #e2e4e9;
+  --color-base-gray-200: #c0c4ce;
+  --color-base-gray-300: #878ea1;
+  --color-base-gray-400: #292c34;
+  --color-base-gray-500: #16181d;
+  --color-base-gray-600: #0d0e11;
+}
+
+/* teste */
