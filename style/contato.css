@@ -21,6 +21,9 @@
         fill: var(--color-principal-blue);
       }
     }
+    a {
+      text-decoration: none;
+    }
   }
 
   .container-card {
